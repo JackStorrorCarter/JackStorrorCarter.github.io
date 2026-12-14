@@ -24,8 +24,6 @@ Also check out the [cegpy](https://cegpy.readthedocs.io/en/latest/intro.html) py
 
 ### Preprints
 
-- **Carter JS**. Parameterising Gaussian Graphical Models. To appear in Proceedings of The 13th International Conference on Probabilistic Graphical Models (PMLR). [Open access preprint](https://arxiv.org/abs/2609.00288)
-
 - **Carter JS**, Rossell D. Positive-definiteness in separable priors: effects on prior interpretability and inference. [Open access preprint](https://arxiv.org/abs/2605.22640)
 
 - **Carter JS** and Molinari C. Existence and optimisation of the partial correlation graphical lasso. [Open access preprint](https://arxiv.org/abs/2510.25712)
@@ -33,6 +31,8 @@ Also check out the [cegpy](https://cegpy.readthedocs.io/en/latest/intro.html) py
 - **Carter JS**. Existence of penalised likelihood estimates and posterior propriety of separable prior distributions for Gaussian precision matrices. [Open access preprint](https://arxiv.org/abs/2505.20005v2)
 
 ### Published papers
+
+- **Carter JS** (2026). Parameterising Gaussian Graphical Models. Proceedings of the 13th International Conference on Probabilistic Graphical Models (PMLR) 343, 167-181. [Published version (open access)](https://proceedings.mlr.press/v343/carter26a.html)
 
 - **Carter JS**, Leonelli M, Riccomagno E, Ugolini A (2025).  Staged trees for discrete longitudinal data. Metrika. [Published version](https://link.springer.com/article/10.1007/s00184-024-00987-9). [Open access preprint](https://arxiv.org/abs/2401.04297).
 
