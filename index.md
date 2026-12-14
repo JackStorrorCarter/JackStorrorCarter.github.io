@@ -34,7 +34,7 @@ Also check out the [cegpy](https://cegpy.readthedocs.io/en/latest/intro.html) py
 
 - **Carter JS** (2026). Parameterising Gaussian Graphical Models. Proceedings of the 13th International Conference on Probabilistic Graphical Models (PMLR) 343, 167-181. [Published version (open access)](https://proceedings.mlr.press/v343/carter26a.html)
 
-- **Carter JS**, Leonelli M, Riccomagno E, Ugolini A (2025).  Staged trees for discrete longitudinal data. Metrika. [Published version](https://link.springer.com/article/10.1007/s00184-024-00987-9). [Open access preprint](https://arxiv.org/abs/2401.04297).
+- **Carter JS**, Leonelli M, Riccomagno E, Ugolini A (2025).  Staged trees for discrete longitudinal data. Metrika, 88, 1185–1218. [Published version](https://link.springer.com/article/10.1007/s00184-024-00987-9). [Open access preprint](https://arxiv.org/abs/2401.04297).
 
 - **Carter JS**, Rossell D, Smith JQ (2024).  Partial correlation graphical LASSO.  Scandinavian Journal of Statistics, 51(1), 32–63. [Published version (open access)](https://onlinelibrary.wiley.com/doi/10.1111/sjos.12675).
 
